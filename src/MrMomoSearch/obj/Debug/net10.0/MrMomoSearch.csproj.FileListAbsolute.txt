@@ -1,0 +1,14 @@
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.GeneratedMSBuildEditorConfig.editorconfig
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.AssemblyInfoInputs.cache
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.AssemblyInfo.cs
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.csproj.CoreCompileInputs.cache
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/bin/Debug/net10.0/MrMomoSearch
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/bin/Debug/net10.0/MrMomoSearch.deps.json
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/bin/Debug/net10.0/MrMomoSearch.runtimeconfig.json
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/bin/Debug/net10.0/MrMomoSearch.dll
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/bin/Debug/net10.0/MrMomoSearch.pdb
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.dll
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/refint/MrMomoSearch.dll
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.pdb
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/MrMomoSearch.genruntimeconfig.cache
+/home/bender/Descargas/paginas_amarillas_mrmomo/src/MrMomoSearch/obj/Debug/net10.0/ref/MrMomoSearch.dll

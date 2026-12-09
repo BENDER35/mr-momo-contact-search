@@ -1,0 +1,11 @@
+{
+  "timestamp": "20261209_201411",
+  "domain": "example.com",
+  "reference": null,
+  "email": null,
+  "emailAddresses": [
+    "cmartorella@edge-security.com"
+  ],
+  "phoneNumbers": [],
+  "source": ".NET Contact Search Tool"
+}
