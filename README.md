@@ -56,3 +56,20 @@ Results are saved as `mr_momo_results_YYYYMMDD_HHMMSS.json` containing:
 
 ## License
 MIT License
+
+<!-- PLATAFORMAS:INICIO -->
+## Plataformas: Windows · Android (APK) · Termux y espejo GitHub <-> GitLab
+
+| Plataforma | Versión en este repo | Uso |
+|---|---|---|
+| Linux | Programa principal del repo (`src/MrMomoSearch/MrMomoSearch.csproj`) | Ejecuta el programa como indica el README principal |
+| Windows | `windows/mr-momo-contact-search.cmd` / `windows/mr-momo-contact-search.ps1`, o el proyecto .NET: `src/MrMomoSearch/MrMomoSearch.csproj`, `src/mr_momo_search.csproj` | `powershell -ExecutionPolicy Bypass -File windows\mr-momo-contact-search.ps1 --list` · `windows\mr-momo-contact-search.cmd` |
+| Android (APK) | `android/mr-momo-contact-search.apk` (WebView + puente a Termux) | Instala el APK y pulsa «Ejecutar en Termux» (requiere Termux de F-Droid) |
+| Termux | `termux/mr-momo-contact-search.sh` | `bash termux/mr-momo-contact-search.sh --install` · `bash termux/mr-momo-contact-search.sh --list` · `bash termux/mr-momo-contact-search.sh --run 1` |
+
+- **Espejo bidireccional automático:** GitHub: https://github.com/BENDER35/mr-momo-contact-search · GitLab: https://gitlab.com/BENDER_5000/mr-momo-contact-search
+- GitLab → GitHub: *push mirror* nativo de GitLab (Settings → Repository → Mirroring) + respaldo `mirror-pull-gitlab.yml`.
+- GitHub → GitLab: workflow `mirror-to-gitlab.yml` + `scripts/mirror.sh --to gitlab` (sin `--force`; si diverge, avisa).
+- Verificar sin escribir: `bash scripts/mirror.sh --to gitlab --verify` y `bash scripts/mirror.sh --to github --verify`.
+- Detalle completo y comandos de compilación: [`PLATAFORMAS.md`](PLATAFORMAS.md).
+<!-- PLATAFORMAS:FIN -->
