@@ -131,6 +131,32 @@ def search_mr_momo(reference=None, email=None, domain="mr-momo.com"):
     return results
 
 
+
+# --- Opción SOS (añadida; implementación común en sos_email.py de la raíz del paquete) ---
+def _sos_import():
+    import os as _os, sys as _sys
+    _here = _os.path.dirname(_os.path.abspath(__file__))
+    _cands = [_here,
+              _os.path.dirname(_here),
+              _os.path.dirname(_os.path.dirname(_here)),
+              _os.path.dirname(_os.path.dirname(_os.path.dirname(_here)))]
+    for _up in _cands:
+        if _os.path.isfile(_os.path.join(_up, "sos_email.py")):
+            if _up not in _sys.path:
+                _sys.path.insert(0, _up)
+            import sos_email as _m
+            return _m
+    raise SystemExit("No se encontro sos_email.py en la raiz del paquete paginas_amarillas_*; "
+                     "ejecuta: python3 sos_email.py --sos")
+
+def _sos_register(parser):
+    _sos_import().add_sos_args(parser)
+
+def _sos_run(args):
+    return _sos_import().run_sos_cli(args)
+# --- fin opción SOS ---
+
+
 def main():
     parser = argparse.ArgumentParser(
         description="Search contact data and reference persons of Mr. Momo"
@@ -156,7 +182,10 @@ def main():
         help="Only show top results"
     )
 
+    _sos_register(parser)
     args = parser.parse_args()
+    if getattr(args, "sos", False) or getattr(args, "list_accounts", False):
+        raise SystemExit(_sos_run(args))
 
     results = search_mr_momo(
         reference=args.reference,

@@ -1,0 +1,2 @@
+id;tipo;nombre;cargo_area;telefono;email;linkedin;direccion;horario;notas;fuente;email_verificacion
+S01;servicio;Mr. Momo;Atencion general;;;;;;Herramienta generica de busqueda de contactos (theHarvester). Los resultados guardados son de prueba con dominio example.com y no son datos de la organizacion: no se inventa ningun correo.;https://mr-momo.com (web oficial, consultada 2026-12-13);sin_correo_publicado
